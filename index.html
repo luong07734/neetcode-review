@@ -3,15 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NeetCode Review</title>
+  <title>NeetCode Review — practice with visual explanations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main id="app">
-    <h1>NeetCode Review</h1>
-    <p>Setup works if you can read this.</p>
-  </main>
+  <div id="app">
+    <header>
+      <div class="brand">
+        <h1>NeetCode Review</h1>
+        <span class="tagline">150 problems · in-browser Python · AI tutor · execution visualizer</span>
+      </div>
+      <div id="stats"></div>
+    </header>
+    <nav>
+      <button data-tab="problems" class="active">Problems</button>
+      <button data-tab="review">Review</button>
+    </nav>
+    <main id="view"></main>
+    <footer>
+      Problem statements &amp; examples from
+      <a href="https://github.com/doocs/leetcode" target="_blank" rel="noopener">doocs/leetcode</a>
+      (CC-BY-SA 4.0). Python runs locally in your browser via
+      <a href="https://pyodide.org" target="_blank" rel="noopener">Pyodide</a>.
+    </footer>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js"></script>
   <script src="data.js"></script>
+  <script src="problems-data.js"></script>
+  <script src="runner.js"></script>
+  <script src="trace.js"></script>
+  <script src="ai.js"></script>
   <script src="app.js"></script>
+  <script src="ambient.js"></script>
 </body>
 </html>
